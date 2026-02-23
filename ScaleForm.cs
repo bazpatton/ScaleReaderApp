@@ -11,7 +11,7 @@ using System.Windows.Forms;
 
 namespace ScaleReaderApp
 {
-    public partial class Form1 : Form
+    public partial class ScaleForm : Form
     {
         private class WeightRecord
         {
@@ -25,7 +25,7 @@ namespace ScaleReaderApp
         private System.Windows.Forms.Timer mockTimer;
         private List<WeightRecord> weightHistory = new List<WeightRecord>();
 
-        public Form1()
+        public ScaleForm()
         {
             InitializeComponent();
             SetupDataGridView();
